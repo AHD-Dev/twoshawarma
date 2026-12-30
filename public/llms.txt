@@ -1,0 +1,24 @@
+# TwoShwarma — Batticaloa, Sri Lanka
+
+> **Note:** TwoShwarma is a fictional demo brand. All details below are sample content for an open-source template project (MIT).
+
+> Established 4+ years in Batticaloa, Sri Lanka. Evening charcoal shawarma, burgers, toasted sandwiches, and hot spiced chai with local delivery available.
+
+## Business Details
+- **Name:** TwoShwarma
+- **Location:** Main Street Corridor, Batticaloa, Sri Lanka
+- **Years Running:** 4+ Years
+- **Opening Hours:** Monday to Sunday, 6:00 PM – 10:00 PM (Asia/Colombo)
+- **Closed Days:** Friday (Closed all day)
+- **Delivery:** Available across Batticaloa town, Kallady, Puliyantivu, and surrounding areas
+- **Phone Hotlines:** 077 265 3437, 078 997 6543
+
+## Complete Menu (Prices in LKR / Rs.)
+1. **Mutton Shawarma** — Rs. 400: Slow-roasted spiced mutton, garlic toum, warm flatbread.
+2. **Chicken Shawarma** — Rs. 300: Char-grilled marinated chicken, crisp pickles, garlic sauce.
+3. **Burger** — Rs. 300: Seared patty, house sauce, toasted bun.
+4. **Sandwich** — Rs. 200: Crisp toasted layers, savory evening filling.
+5. **Chai** — Rs. 150: Hot brewed evening milk tea with whole cardamom.
+
+## Ordering Instructions
+Customers can call 0772653437 or 0789976543 between 6:00 PM and 10:00 PM (except Fridays) for pickup or doorstep delivery in Batticaloa.
