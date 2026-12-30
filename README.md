@@ -59,8 +59,8 @@
 
 ```bash
 # 1. Clone
-git clone [https://github.com](https://github.com/AHD-Dev/twoshawarma/)
-cd two-shawarma
+git clone https://github.com/AHD-Dev/twoshawarma
+cd twoshawarma
 
 # 2. Install
 npm install
