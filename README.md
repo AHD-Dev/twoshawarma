@@ -59,7 +59,7 @@
 
 ```bash
 # 1. Clone
-git clone https://github.com
+git clone [https://github.com](https://github.com/AHD-Dev/twoshawarma/)
 cd two-shawarma
 
 # 2. Install
