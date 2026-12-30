@@ -4,11 +4,14 @@
 
 **A fictional charcoal-shawarma grill in Batticaloa, Sri Lanka — built as a free, production-quality portfolio & starter template that anyone can take and adapt for their own shop.**
 
-[![MIT License](https://shields.io)](./LICENSE)
-[![React](https://shields.io)](https://react.dev)
-[![Vite](https://shields.io)](https://vite.dev)
-[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
-[![PRs Welcome](https://shields.io)](https://makeapullrequest.com)
+
+[![MIT License](https://img.shields.io/badge/License-MIT-E5893B.svg?style=flat-square)](./LICENSE)
+[![React](https://img.shields.io/badge/React-18.3-61dafb.svg?style=flat-square&logo=react&logoColor=61dafb)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-6.0-646cff.svg?style=flat-square&logo=vite&logoColor=646cff)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8.svg?style=flat-square&logo=tailwindcss&logoColor=38bdf8)](https://tailwindcss.com)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://makeapullrequest.com)
+
+
 
 ![TwoShwarma demo preview](./public/images/demo.jpeg)
 
