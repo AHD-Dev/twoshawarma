@@ -4,13 +4,14 @@
 
 **A fictional charcoal-shawarma grill in Batticaloa, Sri Lanka — built as a free, production-quality portfolio & starter template that anyone can take and adapt for their own shop.**
 
-[![MIT License](https://shields.io)](./LICENSE)
-[![React](https://shields.io)](https://react.dev)
-[![Vite](https://shields.io)](https://vite.dev)
-[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
-[![PRs Welcome](https://shields.io)](https://makeapullrequest.com)
+[![MIT License](https://img.shields.io/badge/License-MIT-E5893B.svg?style=flat-square)](./LICENSE)
+[![React](https://img.shields.io/badge/React-18.3-61dafb.svg?style=flat-square&logo=react&logoColor=61dafb)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-6.0-646cff.svg?style=flat-square&logo=vite&logoColor=646cff)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8.svg?style=flat-square&logo=tailwindcss&logoColor=38bdf8)](https://tailwindcss.com)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://makeapullrequest.com)
 
 ![TwoShwarma demo preview](./public/images/demo.jpeg)
+
 *Nocturnal charcoal & ember UI — live status pill, smooth scroll reveals, auto-sliding reviews.*
 
 </div>
@@ -146,21 +147,11 @@ Full attribution details are available in [THIRD_PARTY.md](./THIRD_PARTY.md). Th
 | [Google Fonts](https://google.com) | SIL OFL | Typography (served at runtime) |
 | [Google Maps Embed](https://google.com) | Google Maps Terms | Map iframe (no API key used) |
 
-Demo photography is **AI-generated sample content** and depicts a fictional business.
-No analytics, no tracking, no external SDKs beyond the two services above.
+Demo photography is **AI-generated sample content** and depicts a fictional business. No analytics, no tracking, no external SDKs beyond the two services above.
 
 ## 📄 License
 
-Released under the [MIT License](./LICENSE).
-
-| Permissions | Conditions | Limitations |
-|---|---|---|
-| ✅ Commercial use | Include copyright and license notice | Provided "as is" without warranty |
-| ✅ Modification | | No author liability |
-| ✅ Distribution | | |
-| ✅ Private use | | |
-
----
+Released under the [MIT License](./LICENSE) — free to use, modify, and distribute for personal or commercial projects as long as the copyright and license notice remain included.
 
 ## 🔎 Disclaimer
 
@@ -172,7 +163,6 @@ Released under the [MIT License](./LICENSE).
 
 <div align="center">
 
-**Built by [Maseer Ahamed (AHD-Dev)](https://github.com/AHD-Dev) as an open-source portfolio demo.**
-*© 2026 Maseer Ahamed (AHD-Dev) — MIT License*
+Built by **[Maseer Ahamed (AHD-Dev)](https://github.com)** • © 2026 MIT License
 
 </div>
